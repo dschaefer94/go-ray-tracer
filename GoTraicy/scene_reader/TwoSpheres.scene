@@ -1,0 +1,21 @@
+# TwoSpheres.scene
+
+# camera: eye(vec) view(vec) up(vec) fovy(float) near(float) x_resolution(int) y_resolution(int) far(float)
+camera: 0.0 0.0 10.0  0.0 0.0, -1.0  0.0 1.0 0.0  55.0  1.0  1920  1080  100.0
+
+# globals
+bg_color 		0.0 0.0 0.0
+n_ray_bounces 	1
+
+# point_light: position (vec) color (vec)
+point_light 0.0 10.0 10.0  0.8 0.8 0.8
+
+# material: ambient (vec) diffuse (vec) specular (vec) shininess(int) reflectance(float)
+#green
+material    0.2 0.2 0.2  0.0 0.9 0.0  0.1 0.1 0.1  3 0.0
+#red
+material    0.2 0.2 0.2  0.9 0.0 0.0  1.0 1.0 1.0  10 0.0
+
+#sphere: material_idx (int) center (vec) radius (float)
+sphere 0  -5.0 0.0 0.0  5.0 
+sphere 1   5.0 0.0 0.0  5.0
