@@ -57,6 +57,13 @@ func ReadScene(path string) (*Scene, error) {
 
     //leere Szene (Pointer)
 	scene := &Scene{}
+	/*
+	scene := &Scene{
+    	PointLights: make([]PointLight, 0, 10),
+    	Materials:   make([]Material, 0, 50),
+    	Spheres:     make([]Sphere, 0, 1000),
+    }
+	*/
 
 	//Datei lesen und unliebsame Zeichen entfernen
 	scanner := bufio.NewScanner(file)
