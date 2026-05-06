@@ -1,12 +1,12 @@
 package main
 
 import (
-	"GoTraicy/pkg/scene_reader"
+	"GoTraicy/pkg/reader"
 	"fmt"
 )
 
 func main() {
-	scene, err := scene_reader.ReadScene("pkg/scene_reader/TwoSpheres.scene")
+	scene, err := reader.ReadScene("assets/TwoSpheres.scene")
 	if err != nil {
 		fmt.Println("Fehler beim Lesen der Szene:")
 		fmt.Println(err)
